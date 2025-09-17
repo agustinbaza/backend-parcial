@@ -52,11 +52,17 @@ function deleteUsuario(id) {
   return usuarios.length !== nuevosUsuarios.length;
 }
 
+function loginUsuario(email, password) {
+  const usuarios = getAllUsuarios();
+  return usuarios.find(u => u.email === email && u.password === password) || null;
+}
+
 module.exports = {
   getAllUsuarios,
   getUsuarioById,
   getUsuarioByEmail,
   addUsuario,
   updateUsuario,
-  deleteUsuario
+  deleteUsuario,
+  loginUsuario
 };

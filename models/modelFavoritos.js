@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const FAVORITOS_PATH = path.join(__dirname, '../data/favoritos.json');
+const FAVORITOS_PATH = path.join(__dirname, '../data/dataFavoritos.json');
 
 // Leer todos los favoritos
 function getAllFavoritos() {

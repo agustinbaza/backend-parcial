@@ -1,4 +1,4 @@
-const favoritoModel = require('../models/favoritoModel');
+const favoritoModel = require('../models/modelFavoritos');
 
 // Obtener todos los favoritos
 function getFavoritos(req, res) {

@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const favoritoController = require('../controllers/favoritoController');
+const favoritoController = require('../controllers/controllerFavorito');
 
 // Obtener todos los favoritos
 router.get('/', favoritoController.getFavoritos);
