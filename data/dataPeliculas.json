@@ -1,0 +1,50 @@
+[
+    {
+    "id": 1,
+    "titulo": "El Padrino",
+    "director": "Francis Ford Coppola",
+    "anio": 1972,
+    "genero": "Drama",
+    "imagen": "https://ejemplo.com/imagenes/elpadrino.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Forrest Gump",
+    "director": "Robert Zemeckis",
+    "anio": 1994,
+    "genero": "Drama/Comedia",
+    "imagen": "https://ejemplo.com/imagenes/forrestgump.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Inception",
+    "director": "Christopher Nolan",
+    "anio": 2010,
+    "genero": "Ciencia Ficción",
+    "imagen": "https://ejemplo.com/imagenes/inception.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "The Dark Knight",
+    "director": "Christopher Nolan",
+    "anio": 2008,
+    "genero": "Acción",
+    "imagen": "https://ejemplo.com/imagenes/thedarkknight.jpg"
+  },
+  {
+    "id": 5,
+    "titulo": "Pulp Fiction",
+    "director": "Quentin Tarantino",
+    "anio": 1994,
+    "genero": "Crimen",
+    "imagen": "https://ejemplo.com/imagenes/pulpfiction.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "El Gran Hotel Budapest",
+    "director": "Wes Anderson",
+    "anio": 2014,
+    "genero": "Comedia",
+    "imagen": "https://ejemplo.com/imagenes/elgranhotelbudapest.jpg"
+  }
+]
