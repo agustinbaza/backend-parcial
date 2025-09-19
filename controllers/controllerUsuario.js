@@ -72,10 +72,10 @@ function deleteUsuario(req, res) {
 }
 
 function login(req, res) {
-  const { email, password } = req.body;
-  const usuario = UsuarioModel.loginUsuario(email, password);
-  if (usuario) {
-    res.json({ message: 'Login exitoso', usuario });
+  const { usuario, password } = req.body;
+  const usuariologing = UsuarioModel.loginUsuario(usuario, password);
+  if (usuariologing) {
+    res.json({ message: 'Login exitoso', usuario: usuariologing });
   } else {
     res.status(401).json({ message: 'Credenciales incorrectas' });
   }
